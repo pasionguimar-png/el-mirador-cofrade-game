@@ -1,22 +1,22 @@
-EL MIRADOR COFRADE — EDICIÓN SEMANA SANTA DE LA LAGUNA
+MEJORAS PARA EL MIRADOR COFRADE
 
-ARCHIVOS:
-- index.html
-- styles.css
-- app.js
-- questions.js
+Archivos incluidos:
+- app.js: reemplaza el app.js actual.
+- index-insertar.html: fragmento que debes insertar en index.html.
+- styles-addition.css: añade estas reglas al final de styles.css.
 
-CÓMO PUBLICAR:
-1. Entra en tu repositorio de GitHub.
-2. Sustituye los archivos anteriores por estos cuatro.
-3. Guarda los cambios (Commit changes).
-4. Espera a que GitHub Pages actualice la web y recarga.
+PASOS
+1. Descarga una copia de seguridad de los tres archivos actuales.
+2. En GitHub, abre app.js, pulsa el lápiz, sustituye todo el contenido por app.js de este paquete y confirma el cambio.
+3. En index.html, inserta el contenido de index-insertar.html justo después de la sección id="game" y antes de id="result".
+4. Añade el contenido de styles-addition.css al final de styles.css.
+5. Comprueba el juego en móvil y ordenador.
 
-CONTENIDO:
-10 niveles, 50 preguntas locales con explicación y enlace a la fuente.
+FOTOGRAFÍAS Y CRÉDITOS
+Las imágenes se cargan desde Wikimedia Commons. El código muestra crédito a Koppchen
+y enlace a la ficha de cada fotografía y a la licencia CC BY 3.0.
+Se necesita conexión a Internet para cargar las imágenes.
 
-IMPORTANTE SOBRE LAS FOTOGRAFÍAS:
-Esta versión deja preparada la estructura visual, pero no descarga ni incorpora fotografías de terceros sin permiso. Para añadir fotos reales de los pasos, usa imágenes propias o imágenes cuyo uso te haya autorizado la hermandad, parroquia, Junta o fotógrafo. Después se pueden añadir al proyecto y asociar a cada pregunta. No se han inventado fotografías ni se presentan imágenes genéricas como si fueran pasos de La Laguna.
-
-NOTA:
-Los datos de procesiones con horarios o itinerarios pueden variar cada año. En esta versión se evitan horarios concretos y las preguntas históricas citan los programas/documentos de los que proceden.
+IMPORTANTE
+Este paquete prepara los cambios, pero no modifica automáticamente el repositorio de GitHub.
+Las preguntas de questions.js se mantienen intactas.
